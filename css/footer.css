@@ -1,0 +1,121 @@
+.site-footer {
+  padding: 100px 0;
+  background-color: var(--navy);
+}
+
+.footer-logo,
+.footer-text {
+  color: var(--cloud);
+}
+
+.footer-logo {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.footer-text {
+  max-width: 264px;
+}
+
+.footer-container {
+  display: flex;
+  align-items: flex-start;
+}
+
+.footer-brand {
+  margin-right: 120px;
+}
+
+.footer-social-title {
+  margin-bottom: 16px;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.footer-social-list .social-link:hover,
+.footer-social-list .social-link:focus {
+  background-color: var(--green);
+}
+
+.footer-subscribe {
+  margin-left: 80px;
+}
+
+.footer-subscribe-title {
+  margin-bottom: 16px;
+  color: var(--white);
+  font-weight: 500;
+}
+
+.subscribe-form {
+  display: flex;
+  gap: 24px;
+}
+
+.subscribe-input {
+  width: 264px;
+  height: 40px;
+  padding: 0 16px;
+  border: 1px solid var(--white);
+  border-radius: 4px;
+  color: var(--white);
+  background-color: transparent;
+  box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
+  font-size: 12px;
+  line-height: 2;
+  letter-spacing: 0.04em;
+  transition: border-color var(--transition);
+}
+
+.subscribe-input::placeholder {
+  color: var(--white);
+}
+
+.subscribe-input:focus {
+  border-color: var(--iris);
+  outline: none;
+}
+
+.subscribe-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-width: 165px;
+  height: 40px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 4px;
+  color: var(--white);
+  background-color: var(--iris);
+  font: inherit;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background-color var(--transition);
+}
+
+.subscribe-button:hover,
+.subscribe-button:focus {
+  background-color: var(--ocean);
+}
+
+.footer-status:not(:empty) {
+  margin-top: 12px;
+  color: var(--cloud);
+}
+
+@media (max-width: 1050px) {
+  .footer-container {
+    flex-wrap: wrap;
+    row-gap: 32px;
+  }
+
+  .footer-subscribe {
+    margin-left: 0;
+  }
+
+  .subscribe-form {
+    flex-wrap: wrap;
+  }
+}

@@ -1,0 +1,207 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 10;
+  display: grid;
+  place-items: center;
+  overflow-y: auto;
+  padding: 16px;
+  background-color: rgba(46, 47, 66, 0.4);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--transition),
+    visibility var(--transition);
+}
+
+.backdrop.is-open {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 408px;
+  min-height: 584px;
+  padding: 72px 24px 24px;
+  border-radius: 4px;
+  background-color: #fcfcfc;
+  box-shadow: var(--card-shadow);
+  transform: scale(0.98);
+  transition: transform var(--transition);
+}
+
+.is-open .modal {
+  transform: scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  padding: 0;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  border-radius: 50%;
+  color: var(--navy);
+  background-color: var(--cornflower);
+  cursor: pointer;
+  transition:
+    background-color var(--transition),
+    border-color var(--transition),
+    color var(--transition);
+}
+
+.modal-close:hover,
+.modal-close:focus {
+  border-color: var(--ocean);
+  color: var(--white);
+  background-color: var(--ocean);
+}
+
+.modal-title {
+  margin-bottom: 16px;
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.modal-field {
+  margin-bottom: 8px;
+}
+
+.modal-field label {
+  display: block;
+  margin-bottom: 4px;
+}
+
+.modal-field label,
+.modal-consent {
+  color: var(--light-slate);
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+}
+
+.modal-input-wrap {
+  position: relative;
+}
+
+.modal-input,
+.modal-comment textarea {
+  display: block;
+  width: 100%;
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-radius: 4px;
+  color: var(--navy);
+  background-color: transparent;
+  transition: border-color var(--transition);
+}
+
+.modal-input {
+  height: 40px;
+  padding: 0 12px 0 38px;
+}
+
+.modal-input-wrap svg {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  color: var(--navy);
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: color var(--transition);
+}
+
+.modal-input:focus,
+.modal-comment textarea:focus {
+  border-color: var(--iris);
+  outline: none;
+}
+
+.modal-input:focus + svg {
+  color: var(--iris);
+}
+
+.modal-comment {
+  margin-bottom: 16px;
+}
+
+.modal-comment textarea {
+  height: 120px;
+  padding: 8px 16px;
+  resize: none;
+  font-size: 12px;
+  line-height: 1.17;
+  letter-spacing: 0.04em;
+}
+
+.modal-comment textarea::placeholder {
+  color: rgba(46, 47, 66, 0.4);
+}
+
+.modal-consent {
+  margin-bottom: 24px;
+}
+
+.modal-consent label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.modal-consent a {
+  color: var(--iris);
+  transition: color var(--transition);
+}
+
+.modal-consent a:hover,
+.modal-consent a:focus {
+  color: var(--ocean);
+}
+
+.modal-checkmark {
+  display: grid;
+  flex: 0 0 16px;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border: 1px solid rgba(46, 47, 66, 0.4);
+  border-radius: 2px;
+  color: var(--cloud);
+  transition:
+    border-color var(--transition),
+    background-color var(--transition);
+}
+
+.modal-checkmark svg {
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.modal-consent input:checked + label .modal-checkmark {
+  border-color: var(--ocean);
+  background-color: var(--ocean);
+}
+
+.modal-consent input:checked + label svg {
+  opacity: 1;
+}
+
+.modal-consent input:focus-visible + label .modal-checkmark {
+  outline: 2px solid var(--iris);
+  outline-offset: 2px;
+}
+
+.modal-status:not(:empty) {
+  margin-top: 12px;
+  text-align: center;
+}

@@ -1,0 +1,64 @@
+.site-header {
+  border-bottom: 1px solid var(--cornflower);
+  box-shadow: var(--card-shadow);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+}
+
+.header-logo {
+  margin-right: 76px;
+  padding: 24px 0;
+}
+
+.header-menu,
+.contacts-list {
+  display: flex;
+  gap: 40px;
+}
+
+.nav-link,
+.contacts-link {
+  display: block;
+  padding: 24px 0;
+  transition: color var(--transition);
+}
+
+.nav-link {
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.contacts {
+  margin-left: auto;
+  font-style: normal;
+}
+
+.contacts-link {
+  color: var(--slate);
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.contacts-link:hover,
+.contacts-link:focus {
+  color: var(--ocean);
+}
+
+.nav-link-current {
+  position: relative;
+  color: var(--ocean);
+}
+
+.nav-link-current::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 4px;
+  border-radius: 2px;
+  background-color: var(--ocean);
+  content: "";
+}
