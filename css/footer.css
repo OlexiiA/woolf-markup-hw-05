@@ -38,7 +38,7 @@
 }
 
 .footer-subscribe {
-  margin-left: 80px;
+  margin-left: 83px;
 }
 
 .footer-subscribe-title {
@@ -62,7 +62,7 @@
   background-color: transparent;
   box-shadow: 0 4px 4px rgba(0, 0, 0, 0.15);
   font-size: 12px;
-  line-height: 2;
+  line-height: 1.17;
   letter-spacing: 0.04em;
   transition: border-color var(--transition);
 }
@@ -72,7 +72,7 @@
 }
 
 .subscribe-input:focus {
-  border-color: var(--iris);
+  border-color: var(--green);
   outline: none;
 }
 
@@ -97,7 +97,7 @@
 
 .subscribe-button:hover,
 .subscribe-button:focus {
-  background-color: var(--ocean);
+  background-color: var(--green);
 }
 
 .footer-status:not(:empty) {
