@@ -7,20 +7,13 @@ const pageSections = document.querySelectorAll(
 );
 
 function setModalOpen(isOpen) {
-  if (!isOpen) {
-    pageSections.forEach((section) => (section.inert = false));
-    orderButton.focus();
-  }
-
   backdrop.classList.toggle("is-open", isOpen);
-  backdrop.inert = !isOpen;
   orderButton.setAttribute("aria-expanded", String(isOpen));
   document.body.style.overflow = isOpen ? "hidden" : "";
 
-  if (isOpen) {
-    pageSections.forEach((section) => (section.inert = true));
-    closeButton.focus();
-  }
+  pageSections.forEach((section) => (section.inert = isOpen));
+  const focusTarget = isOpen ? closeButton : orderButton;
+  focusTarget.focus();
 }
 
 orderButton.addEventListener("click", () => setModalOpen(true));
