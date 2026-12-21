@@ -23,7 +23,7 @@
   position: relative;
   width: 100%;
   max-width: 408px;
-  min-height: 584px;
+  min-height: 582px;
   padding: 72px 24px 24px;
   border-radius: 4px;
   background-color: #fcfcfc;
@@ -74,8 +74,8 @@
   text-align: center;
 }
 
-.modal-field {
-  margin-bottom: 8px;
+.modal-field + .modal-field {
+  margin-top: 8px;
 }
 
 .modal-field label {
@@ -131,10 +131,6 @@
   color: var(--iris);
 }
 
-.modal-comment {
-  margin-bottom: 16px;
-}
-
 .modal-comment textarea {
   height: 120px;
   padding: 8px 16px;
@@ -149,7 +145,7 @@
 }
 
 .modal-consent {
-  margin-bottom: 24px;
+  margin: 16px 0 24px;
 }
 
 .modal-consent label {
@@ -171,12 +167,12 @@
 
 .modal-checkmark {
   display: grid;
-  flex: 0 0 16px;
+  flex: 0 0 14px;
   place-items: center;
-  width: 16px;
-  height: 16px;
+  width: 14px;
+  height: 14px;
   border: 1px solid rgba(46, 47, 66, 0.4);
-  border-radius: 2px;
+  border-radius: 1.75px;
   color: var(--cloud);
   transition:
     border-color var(--transition),
